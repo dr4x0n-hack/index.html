@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>dr4x0n Rubik — 3D Cube</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ui">
+    <h1>dr4x0n Rubik</h1>
+    <div class="row">
+      <button id="scrambleBtn">S — Scramble</button>
+      <button id="resetBtn">R — Reset</button>
+    </div>
+    <div class="muted">Klaviatura: U D L R F B (katta yoki kichik). S — scramble. R — reset.</div>
+    <div class="muted">Sichqon bilan aylantiring yoki tugmalar bilan qatlamlarni burang.</div>
+  </div>
+
+  <div id="container"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
